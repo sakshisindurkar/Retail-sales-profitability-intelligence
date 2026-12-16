@@ -8,10 +8,7 @@ An end-to-end analytics project using SQL Server and Power BI to study sales, pr
 
 ## Dashboard Preview
 
-### Summary Dashboard
 ![Summary Dashboard](retail_analysis_dashboard.png)
-
-![Dashboard](images/retail_analysis_dashboard.png)
 
 ## 1. Business problem
 Revenue totals alone do not show where a retailer earns or loses money. This project answers:
