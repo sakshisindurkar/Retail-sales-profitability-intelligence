@@ -4,6 +4,13 @@ An end-to-end analytics project using SQL Server and Power BI to study sales, pr
 
 > The data is synthetic training data. Findings show the analysis approach and do not describe a real company.
 
+</> Markdown
+
+## Dashboard Preview
+
+### Summary Dashboard
+![Summary Dashboard](retail_analysis_dashboard.png)
+
 ![Dashboard](images/retail_analysis_dashboard.png)
 
 ## 1. Business problem
